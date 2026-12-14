@@ -564,3 +564,27 @@ dialog.ash{border-radius:8px}
 .person-photo{border-color:var(--p-sky)}
 .stairs li{border-radius:0 6px 6px 0}
 @media (min-width:1280px){.primary-nav a{white-space:nowrap;font-size:.92rem}.primary-nav ul{gap:.95rem}.head-actions .btn{padding-inline:1.05rem}}
+
+/* Tweespoor v2: zakelijker, met eigen platte illustraties in plaats van foto's */
+html{background:var(--bg)}
+h1,h2{font-weight:600;letter-spacing:-.02em}
+.hero{padding:clamp(2.5rem,5vw,4.5rem) 0 clamp(2.5rem,5vw,4rem);background:var(--bg);border-bottom:1px solid var(--line)}
+.hero::before,.hero::after,.page-head::before,.page-head::after{display:none}
+.hero h1{font-size:clamp(2rem,1.3rem + 2.4vw,3.1rem);max-width:18ch}
+.hero-grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.hero-media{width:100%}
+.hero-img{aspect-ratio:4/3;border-radius:4px;box-shadow:none}
+.hero-blob,.float-chip{display:none}
+.ph-media::before{display:none}
+.ph-media img,.media-split .photo img{border-radius:4px;box-shadow:none}
+.cards>*,.cards>:nth-child(2),.cards>:nth-child(3){border-top:1px solid var(--line);border-left:4px solid var(--accent);border-radius:4px}
+.cards>*:hover{box-shadow:none;border-color:var(--brand);border-left-color:var(--accent)}
+.stat-pills{gap:0}
+.stat-pills li{border:0;border-right:1px solid rgba(255,255,255,.3);border-radius:0;padding:.6rem 1.6rem}
+.stat-pills li:last-child{border-right:0}
+.section--alt{background:var(--surface)}
+:root[data-theme="dark"] .hero-img,:root[data-theme="dark"] .media-split .photo img,:root[data-theme="dark"] .ph-media img{filter:brightness(.92)}
+@media (max-width:900px){.hero-grid{grid-template-columns:1fr}.hero-media{width:100%;max-width:560px}}
+@media (max-width:700px){.stat-pills li{border-right:0;border-bottom:1px solid rgba(255,255,255,.3);width:100%}.stat-pills li:last-child{border-bottom:0}}
+.stat-pills{gap:.4rem 2.6rem}.stat-pills li,.stat-pills li:last-child{border:0;padding:.4rem 0}
+@media (max-width:700px){.stat-pills li{border:0;width:auto}}
