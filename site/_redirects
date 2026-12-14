@@ -1,10 +1,14 @@
-# Oude domein en www naar coach2punt0.nl
-https://versie2punt0.nl/*      https://coach2punt0.nl/:splat  301!
-http://versie2punt0.nl/*       https://coach2punt0.nl/:splat  301!
-https://www.versie2punt0.nl/*  https://coach2punt0.nl/:splat  301!
-http://www.versie2punt0.nl/*   https://coach2punt0.nl/:splat  301!
-https://www.coach2punt0.nl/*   https://coach2punt0.nl/:splat  301!
-http://www.coach2punt0.nl/*    https://coach2punt0.nl/:splat  301!
+# Oude domeinen en www naar tweespoor.nl (werkt pas als deze domeinen in Netlify aan de site gekoppeld zijn)
+https://coach2punt0.nl/*           https://tweespoor.nl/:splat  301!
+http://coach2punt0.nl/*            https://tweespoor.nl/:splat  301!
+https://www.coach2punt0.nl/*       https://tweespoor.nl/:splat  301!
+http://www.coach2punt0.nl/*        https://tweespoor.nl/:splat  301!
+https://versie2punt0.nl/*          https://tweespoor.nl/:splat  301!
+http://versie2punt0.nl/*           https://tweespoor.nl/:splat  301!
+https://www.versie2punt0.nl/*      https://tweespoor.nl/:splat  301!
+http://www.versie2punt0.nl/*       https://tweespoor.nl/:splat  301!
+https://www.tweespoor.nl/*         https://tweespoor.nl/:splat  301!
+http://www.tweespoor.nl/*          https://tweespoor.nl/:splat  301!
 
 # Oude paden
 /jeugdhulp /hulpaanbod/ 301

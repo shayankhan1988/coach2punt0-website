@@ -25,7 +25,7 @@ const CONTENT = path.join(ROOT, 'content');
 // Contactgegevens zoals ze in de HTML staan. Wijkt content/algemeen.json
 // hiervan af, dan worden ze op alle pagina's (ook in JSON-LD en llms.txt) vervangen.
 const BASE_TEL = '06 21 97 13 29';
-const BASE_EMAIL = 'contact@coach2punt0.nl';
+const BASE_EMAIL = 'contact@tweespoor.nl';
 
 const fail = (msg) => { console.error(`\nBuild gestopt: ${msg}\n`); process.exit(1); };
 
@@ -182,18 +182,19 @@ function phoneVariants(display) {
 // Alleen vooraf geteste kleurensets: tekst, links en knoppen houden overal
 // minstens WCAG AA-contrast (4,5:1), in licht en donker. Merkkleuren en logo
 // blijven gelijk. Bij "standaard" met alles aan verandert er niets.
+// Tweespoor (dec 2026): sets aangepast aan spoorblauw/seinrood, geen pastel meer.
 const THEMAS = {
   warm: {
-    light: { bg: '#FBF7F1', surface: '#F7EEE6', line: '#EADFD3', 'p-lav': '#FCE6DC', 'p-mint': '#FFF0D4', 'p-peach': '#FFE0D3', 'p-sky': '#F6E6EE', 'p-butter': '#FFF1C9' },
-    dark: { bg: '#1B1520', surface: '#261D2A', line: '#3E3040', 'p-lav': '#3A2730', 'p-mint': '#36301E', 'p-peach': '#40262A', 'p-sky': '#33233A', 'p-butter': '#3A321E' },
+    light: { bg: '#FBF9F5', surface: '#F2EDE4', line: '#E4DCCF', 'p-lav': '#F1ECE4', 'p-mint': '#F5F0E7', 'p-peach': '#F9ECE8', 'p-sky': '#EDEEF1', 'p-butter': '#FAF0DC' },
+    dark: { bg: '#10162E', surface: '#1A2140', line: '#2E3656', 'p-lav': '#1D2447', 'p-mint': '#1A2143', 'p-peach': '#2C1D36', 'p-sky': '#1A2748', 'p-butter': '#2C2826' },
   },
   fris: {
-    light: { bg: '#F6FBFA', surface: '#E8F4F0', line: '#D4E7E1', 'p-lav': '#E1EFFA', 'p-mint': '#DAF3E9', 'p-peach': '#E5F5EC', 'p-sky': '#DAEEF9', 'p-butter': '#E9F6E1' },
-    dark: { bg: '#0F191C', surface: '#162428', line: '#2A3E42', 'p-lav': '#1C2F47', 'p-mint': '#1B3934', 'p-peach': '#1E3433', 'p-sky': '#1A2E40', 'p-butter': '#253522' },
+    light: { bg: '#F7F9FC', surface: '#EAF0F8', line: '#D9E1EE', 'p-lav': '#E4EBF6', 'p-mint': '#EAF0F8', 'p-peach': '#F7ECEF', 'p-sky': '#E1EAF7', 'p-butter': '#F8F1E2' },
+    dark: { bg: '#0A1840', surface: '#122455', line: '#283C70', 'p-lav': '#16295C', 'p-mint': '#132657', 'p-peach': '#2A1C42', 'p-sky': '#123063', 'p-butter': '#2B2A30' },
   },
   rustig: {
-    light: { bg: '#FFFFFF', surface: '#F6F5F9', line: '#E6E4EE', 'p-lav': '#F1EFF8', 'p-mint': '#EFF5F2', 'p-peach': '#F8F1EE', 'p-sky': '#EEF3F8', 'p-butter': '#F8F5EA' },
-    dark: { bg: '#141318', surface: '#1D1C23', line: '#33313D', 'p-lav': '#26243A', 'p-mint': '#1F2B28', 'p-peach': '#2D2326', 'p-sky': '#1F2834', 'p-butter': '#2B2920' },
+    light: { bg: '#FFFFFF', surface: '#F4F5F7', line: '#E3E5EA', 'p-lav': '#F1F2F5', 'p-mint': '#F4F5F7', 'p-peach': '#F7F1F1', 'p-sky': '#EFF1F5', 'p-butter': '#F7F4EC' },
+    dark: { bg: '#0E1222', surface: '#181D30', line: '#2D3348', 'p-lav': '#1C2236', 'p-mint': '#181D30', 'p-peach': '#261C2A', 'p-sky': '#1A2238', 'p-butter': '#26241F' },
   },
 };
 function themeCss() {
@@ -260,7 +261,7 @@ for (const file of files) {
     }
     if (theme) {
       html = html.replace('<link rel="stylesheet" href="/assets/styles.css">', '<link rel="stylesheet" href="/assets/styles.css"><link rel="stylesheet" href="/assets/theme.css">');
-      if (theme.bg) html = html.replace('<meta name="theme-color" content="#FBF9F6">', `<meta name="theme-color" content="${theme.bg}">`);
+      if (theme.bg) html = html.replace('<meta name="theme-color" content="#F6F3EE">', `<meta name="theme-color" content="${theme.bg}">`);
     }
     if (file.endsWith(path.join('veelgestelde-vragen', 'index.html'))) html = updateFaqJsonLd(html);
   }
