@@ -1,6 +1,6 @@
-# Coach 2punt0 website
+# Tweespoor website (voorheen Coach 2punt0)
 
-Statische website van https://coach2punt0.nl, gehost op Netlify. Teksten en foto's
+Statische website van https://tweespoor.nl, gehost op Netlify. Teksten en foto's
 worden aangepast via [Pages CMS](https://app.pagescms.org) (zie `HANDLEIDING.md`).
 
 ## Hoe het werkt

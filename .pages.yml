@@ -53,15 +53,12 @@ content:
         description: "Alle sets zijn getest op leesbaarheid, in licht en donker. Logo en knoppen blijven hetzelfde."
         options:
           values:
-            - { value: standaard, label: "Standaard (pastel paars, mint en perzik)" }
-            - { value: warm, label: "Warm (zand, perzik en geel)" }
-            - { value: fris, label: "Fris (mint en lichtblauw)" }
-            - { value: rustig, label: "Rustig (wit en zachtgrijs)" }
+            - { value: standaard, label: "Standaard (wit en kalkwit)" }
+            - { value: warm, label: "Warm (zandtinten)" }
+            - { value: fris, label: "Koel (lichtblauw en grijs)" }
+            - { value: rustig, label: "Rustig (wit en lichtgrijs)" }
       - name: kleurverloop
-        label: Zachte kleurvlekken op de achtergrond
-        type: boolean
-      - name: versiering
-        label: Kleine figuurtjes op de achtergrond (rondjes, plusjes, golfjes)
+        label: Zacht kleurverloop bovenaan de achtergrond
         type: boolean
 
   - name: home
@@ -139,7 +136,7 @@ content:
     fields:
       - { name: intro, label: Introtekst bovenaan, type: text, required: true }
       - name: waarom
-        label: Waarom Coach 2punt0?
+        label: Waarom Tweespoor?
         type: object
         fields:
           - { name: kop, label: Eerste zin (groot), type: text, required: true }

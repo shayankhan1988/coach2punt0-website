@@ -25,4 +25,4 @@ Allow: /
 User-agent: Applebot-Extended
 Allow: /
 
-Sitemap: https://coach2punt0.nl/sitemap.xml
+Sitemap: https://tweespoor.nl/sitemap.xml

@@ -1,5 +1,5 @@
 {
-  "kleuren": "warm",
-  "kleurverloop": true,
+  "kleuren": "standaard",
+  "kleurverloop": false,
   "versiering": false
 }

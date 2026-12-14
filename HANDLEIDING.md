@@ -1,4 +1,4 @@
-# Handleiding: teksten en foto's aanpassen op coach2punt0.nl
+# Handleiding: teksten en foto's aanpassen op tweespoor.nl
 
 Hoi Mounir! Met Pages CMS pas je zelf teksten en foto's op de website aan. Je kunt
 het ontwerp niet per ongeluk kapotmaken: je vult alleen tekstvakken in.
@@ -19,7 +19,7 @@ Tip: zet https://app.pagescms.org als bladwijzer.
 1. Kies links het onderdeel, bijvoorbeeld **Homepage**, **Over ons** of **Veelgestelde vragen**.
 2. Pas de tekst aan in het vakje.
 3. Klik rechtsboven op **Save** (opslaan).
-4. Na ongeveer 1 tot 2 minuten staat de wijziging live op coach2punt0.nl.
+4. Na ongeveer 1 tot 2 minuten staat de wijziging live op tweespoor.nl.
    Zie je het nog niet? Ververs de pagina met Ctrl+F5 (Mac: Cmd+Shift+R).
 
 Een enter in een tekstvak wordt een nieuwe regel. Een lege regel ertussen
@@ -46,7 +46,7 @@ toestemming van de mensen erop.
 | Thema (kleuren en achtergrond) | Kleurenset (standaard, warm, fris of rustig), kleurvlekken en figuurtjes op de achtergrond aan of uit |
 | Contact en bereikbaarheid | Telefoonnummer en e-mailadres (op alle pagina's), bereikbaarheid, intro contactpagina |
 | Homepage | Grote titel, introtekst, foto's, de drie blokken, de cijfers, het blok "Bij ons begint het met luisteren" |
-| Over ons | Intro, "Waarom Coach 2punt0?", jouw tekst, foto en labels |
+| Over ons | Intro, "Waarom Tweespoor?", jouw tekst, foto en labels |
 | Werken bij en vacatures | Intro, foto, wie we zoeken, vacatures |
 | Trainingen | Intro, aanbod, thema's, voor wie |
 | Veelgestelde vragen | Alle vragen en antwoorden, per onderwerp |

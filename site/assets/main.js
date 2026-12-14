@@ -1,4 +1,4 @@
-/* 2punt0 — progressive enhancement. Zonder JS blijven alle pagina's en formulieren bruikbaar. */
+/* Tweespoor — progressive enhancement. Zonder JS blijven alle pagina's en formulieren bruikbaar. */
 (function () {
   'use strict';
   var d = document, root = d.documentElement;

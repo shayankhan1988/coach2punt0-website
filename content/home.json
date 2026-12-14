@@ -1,9 +1,9 @@
 {
   "hero": {
     "titel": "Specialistische jeugdhulp bij online en offline radicalisering",
-    "intro": "Coach 2punt0 zet specialistische expertise in waar veiligheid en maatschappelijk belang samenkomen. Met ambulante begeleiding, advies en trainingen ondersteunen we jongeren, gezinnen en professionals. Wanneer zorgen om radicalisering directe aandacht vragen, kan ons Ambulant Spoedhulpteam (ASH) binnen 3 uur na aanmelding op locatie zijn.",
-    "foto": "/assets/img/jongere-pet-1200.webp",
-    "foto_alt": "Een glimlachende jongere met een pet"
+    "intro": "Tweespoor zet specialistische expertise in waar veiligheid en maatschappelijk belang samenkomen. Met ambulante begeleiding, advies en trainingen ondersteunen we jongeren, gezinnen en professionals. Wanneer zorgen om radicalisering directe aandacht vragen, kan ons Ambulant Spoedhulpteam (ASH) binnen 3 uur na aanmelding op locatie zijn.",
+    "foto": "/assets/img/illustratie-gesprek-tafel-1200.webp",
+    "foto_alt": "Illustratie: een begeleider en een jongere in gesprek aan tafel"
   },
   "kaarten": {
     "begeleiding": {
@@ -48,8 +48,8 @@
     "jongere_tekst": "Je hoeft het niet alleen uit te zoeken. Wat vind jij belangrijk en waar loop je op vast? Daar stellen we samen doelen bij op, in gewone taal.",
     "ouder_titel": "Ben je ouder of verzorger?",
     "ouder_tekst": "Jij kent je kind het best. We betrekken je vanaf het begin en houden je op de hoogte, ook als je zorgen hebt over wat je kind online doet.",
-    "foto": "/assets/img/jongeren-samen-1200.webp",
-    "foto_alt": "Jongeren in gesprek aan een tafel buiten"
+    "foto": "/assets/img/illustratie-gesprek-begeleider-1200.webp",
+    "foto_alt": "Illustratie: een begeleider in gesprek met een jongere"
   },
   "kwaliteit": {
     "titel": "Wij werken met SKJ-geregistreerde professionals",
